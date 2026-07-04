@@ -1,0 +1,75 @@
+========================================
+  Akati v1.0 - 桌面快捷轮盘启动器
+========================================
+
+【安装与运行】
+
+  双击 publish/RadialWheel.exe 即可运行。
+  软件会在系统托盘（通知区域）显示蓝色轮盘图标。
+  后台常驻，资源占用约 100MB。
+
+
+【基本操作】
+
+  长按 CapsLock（约0.3秒） →  召唤轮盘
+  移动鼠标到目标扇区        →  高亮选中
+  松开 CapsLock             →  启动对应功能
+  按 ESC                    →  关闭轮盘（不启动）
+  鼠标滚轮                  →  切换 4 个轮盘
+  按数字键 1-4              →  快速跳转轮盘
+  鼠标在中心圆圈内松手       →  仅关闭，不触发
+
+
+【添加应用快捷方式】
+
+  1. 右键托盘图标 → Settings / 设置
+  2. 点击上方轮盘标签切换目标轮盘
+  3. + Add App → 选择 .exe 或 .lnk 文件
+  4. + Add Folder → 输入文件夹路径
+  5. 右键内置功能面板 → 选择后点 Add to Current Wheel
+  6. 点击 Save 保存
+
+
+【排除应用（游戏中不触发）】
+
+  Settings → Excluded Apps 按钮 → Scan Running Apps
+  → 勾选要排除的应用 → OK → Save
+
+
+【内置功能】
+
+  窗口置顶  - 将前台窗口固定在最前
+  取色器    - 屏幕取色复制 HEX 到剪贴板
+  定时休眠  - 设定时间后自动休眠
+  老板键    - 一键隐藏所有窗口并静音
+  截图      - 打开 Win+Shift+S 截图
+  快速计时器 - 倒计时提醒
+  剪贴板历史 - 打开 Win+V 剪贴板
+  终端      - 快速启动 Windows Terminal
+
+
+【配置路径】
+
+  %APPDATA%\RadialWheel\shortcuts.json
+  高级用户可直接编辑此文件修改所有设置
+
+
+【开机自启】
+
+  方法一（推荐）：
+    Win+R → 输入 shell:startup → 回车
+    → 将 publish\RadialWheel.exe 创建快捷方式放入此文件夹
+
+  方法二：
+    将 RadialWheel.exe 的快捷方式拖入：
+    C:\Users\<用户名>\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup
+
+
+【退出软件】
+
+  右键托盘图标 → Exit / 退出
+
+
+========================================
+  Akati v1.0  |  Windows 11  |  .NET 8
+========================================

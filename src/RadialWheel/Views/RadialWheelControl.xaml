@@ -1,0 +1,66 @@
+<UserControl x:Class="RadialWheel.Views.RadialWheelControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Width="520" Height="520">
+
+    <Grid>
+        <!-- Orbit layer: clockwise -->
+        <Canvas x:Name="OrbitCW" Width="520" Height="520"
+                IsHitTestVisible="False" Panel.ZIndex="0">
+            <Canvas.RenderTransform>
+                <RotateTransform x:Name="OrbitCWRot" CenterX="260" CenterY="260"/>
+            </Canvas.RenderTransform>
+        </Canvas>
+        <!-- Orbit layer: counter-clockwise -->
+        <Canvas x:Name="OrbitCCW" Width="520" Height="520"
+                IsHitTestVisible="False" Panel.ZIndex="0">
+            <Canvas.RenderTransform>
+                <RotateTransform x:Name="OrbitCCWRot" CenterX="260" CenterY="260"/>
+            </Canvas.RenderTransform>
+        </Canvas>
+
+        <!-- SVG-like wheel canvas -->
+        <Canvas x:Name="WheelCanvas" Width="520" Height="520"
+                Background="Transparent" Panel.ZIndex="1"/>
+
+        <!-- Center hub (drawn on top of sectors) -->
+        <Grid x:Name="CenterHub"
+              Width="110" Height="110"
+              HorizontalAlignment="Center" VerticalAlignment="Center"
+              Cursor="Hand"
+              MouseLeftButtonDown="CenterHub_Click"
+              IsHitTestVisible="True"
+              Panel.ZIndex="100">
+            <!-- Hub background -->
+            <Ellipse x:Name="HubBg"
+                     Width="110" Height="110"
+                     Fill="#0AFFFFFF"
+                     Stroke="#15FFFFFF" StrokeThickness="1"/>
+            <!-- Close icon -->
+            <StackPanel x:Name="HubDefault"
+                        HorizontalAlignment="Center" VerticalAlignment="Center">
+                <TextBlock Text="X" FontSize="18" FontWeight="Light"
+                           Foreground="#50FFFFFF"
+                           HorizontalAlignment="Center"
+                           FontFamily="Segoe UI"/>
+                <TextBlock Text="ESC" FontSize="9"
+                           Foreground="#25FFFFFF"
+                           HorizontalAlignment="Center"
+                           FontFamily="Segoe UI"
+                           Margin="0,2,0,0"/>
+            </StackPanel>
+            <!-- Hovered item info (hidden by default) -->
+            <StackPanel x:Name="HubHovered"
+                        HorizontalAlignment="Center" VerticalAlignment="Center"
+                        Visibility="Collapsed">
+                <Image x:Name="HubIcon" Width="22" Height="22"/>
+                <TextBlock x:Name="HubLabel" Text="OPEN" FontSize="9"
+                           Foreground="#60A5FA"
+                           HorizontalAlignment="Center"
+                           FontFamily="Segoe UI"
+                           FontWeight="SemiBold"
+                           Margin="0,4,0,0"/>
+            </StackPanel>
+        </Grid>
+    </Grid>
+</UserControl>

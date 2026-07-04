@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet build *)",
+      "Bash(dotnet restore *)",
+      "Bash(dotnet run *)",
+      "Bash(dotnet publish *)",
+      "Bash(dotnet test *)",
+      "Bash(dotnet new *)",
+      "Bash(dotnet sln *)",
+      "Bash(mkdir *)",
+      "Bash(git *)",
+      "Bash(ls *)",
+      "Bash(dotnet --version *)",
+      "Bash(dotnet --list-sdks *)",
+      "Bash(tasklist *)"
+    ],
+    "deny": []
+  },
+  "env": {
+    "DOTNET_CLI_TELEMETRY_OPTOUT": "1",
+    "DOTNET_ROOT": "E:/dotnet",
+    "PATH": "E:/dotnet;${PATH}"
+  }
+}

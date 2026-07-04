@@ -1,0 +1,16 @@
+{
+  "hotkey": "CapsLock",
+  "longPressDurationMs": 500,
+  "wheelRadius": 180,
+  "iconSize": 32,
+  "items": [
+    {
+      "name": "添加快捷方式",
+      "executablePath": "builtin://settings",
+      "iconPath": null,
+      "arguments": "",
+      "enabled": true,
+      "order": 0
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+<Window x:Class="RadialWheel.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:views="clr-namespace:RadialWheel.Views"
+        AllowsTransparency="True"
+        WindowStyle="None"
+        ResizeMode="NoResize"
+        Topmost="True"
+        ShowInTaskbar="False"
+        Background="Transparent"
+        Visibility="Hidden"
+        Width="800" Height="600">
+
+    <Grid>
+        <!-- Overlay background -->
+        <Border x:Name="OverlayBg" Opacity="0">
+            <Border.Background>
+                <RadialGradientBrush Center="0.5,0.5" RadiusX="0.8" RadiusY="0.8">
+                    <GradientStop Color="#59080A14" Offset="0"/>
+                    <GradientStop Color="#59080A14" Offset="1"/>
+                </RadialGradientBrush>
+            </Border.Background>
+        </Border>
+
+        <!-- Wheel container -->
+        <Grid HorizontalAlignment="Center" VerticalAlignment="Center">
+            <!-- Wheel title -->
+            <StackPanel HorizontalAlignment="Center" VerticalAlignment="Top"
+                        Margin="0,-30,0,0">
+                <TextBlock x:Name="WheelTitle" Text=""
+                           FontSize="14" FontWeight="SemiBold"
+                           Foreground="#60FFFFFF"
+                           FontFamily="Microsoft YaHei UI"
+                           HorizontalAlignment="Center" Opacity="0"/>
+                <StackPanel x:Name="Dots" Orientation="Horizontal"
+                            HorizontalAlignment="Center" Margin="0,8,0,0"/>
+            </StackPanel>
+
+            <!-- Sub-wheel indicator (independent layer) -->
+            <Canvas x:Name="IndicatorCanvas" Width="520" Height="520"
+                    Visibility="Collapsed" IsHitTestVisible="False" Panel.ZIndex="10"/>
+
+            <!-- The wheel control -->
+            <views:RadialWheelControl x:Name="Wheel"
+                                       DataContext="{Binding}"
+                                       Visibility="Collapsed"/>
+        </Grid>
+
+        <!-- Hint -->
+        <TextBlock Text="Scroll to switch wheel · 滚轮切换轮盘"
+                   Foreground="#20FFFFFF" FontSize="11"
+                   FontFamily="Microsoft YaHei UI"
+                   HorizontalAlignment="Center"
+                   VerticalAlignment="Bottom"
+                   Margin="0,0,0,48"
+                   Opacity="0" x:Name="Hint"/>
+    </Grid>
+</Window>

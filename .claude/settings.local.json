@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(export DOTNET_ROOT=\"E:/dotnet\")",
+      "Bash(export PATH=\"/e/dotnet:/c/Program Files/dotnet:$PATH\")",
+      "Bash(dotnet build *)",
+      "Bash(powershell.exe -Command \"Stop-Process -Name RadialWheel -Force\")",
+      "Bash(cmd.exe //c \"taskkill /F /PID 72636\")",
+      "Bash(tasklist)",
+      "Bash(/c/Windows/System32/taskkill.exe //F //IM TestHook.exe)",
+      "Bash(/c/Windows/System32/taskkill.exe //F //IM RadialWheel.exe)",
+      "Bash(awk '{if \\(NF>=2\\) print $1, $2; else if \\(NF==1\\) print $1}')",
+      "Bash(echo \"PID=$!\")",
+      "Bash(/c/Windows/System32/tasklist.exe)",
+      "Bash(echo \"Launched PID=$!\")",
+      "Bash(echo \"EXIT=$?\")",
+      "Bash(/c/Windows/System32/taskkill.exe //F //PID 81492)",
+      "Bash(mkdir -p /tmp/wheel_ui)",
+      "Bash(unzip -o \"C:/Users/husubenen/Downloads/透明轮盘组件设计.zip\" -d /tmp/wheel_ui)",
+      "Bash(gh auth *)"
+    ]
+  }
+}

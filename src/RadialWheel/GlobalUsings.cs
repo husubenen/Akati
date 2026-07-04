@@ -1,0 +1,21 @@
+global using System;
+global using System.Collections.Generic;
+global using System.IO;
+global using System.Linq;
+global using System.Threading;
+global using System.Threading.Tasks;
+global using System.Windows;
+global using System.Windows.Controls;
+global using System.Windows.Input;
+global using System.Windows.Media;
+global using System.Windows.Media.Animation;
+
+global using Application = System.Windows.Application;
+global using MessageBox = System.Windows.MessageBox;
+global using UserControl = System.Windows.Controls.UserControl;
+global using KeyEventArgs = System.Windows.Input.KeyEventArgs;
+global using Key = System.Windows.Input.Key;
+global using MouseButtonEventArgs = System.Windows.Input.MouseButtonEventArgs;
+global using OpenFileDialog = Microsoft.Win32.OpenFileDialog;
+global using ScaleTransform = System.Windows.Media.ScaleTransform;
+global using WinFormsKeys = System.Windows.Forms.Keys;
